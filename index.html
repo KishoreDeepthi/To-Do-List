@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskNest – To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>TaskNest</h1>
+      <p class="subtitle" id="dateLabel"></p>
+    </header>
+
+    <form id="taskForm" class="task-form" autocomplete="off">
+      <label for="taskInput" class="sr-only">New task</label>
+      <input type="text" id="taskInput" placeholder="What needs to be done?" maxlength="120" required />
+      <button type="submit" class="btn btn-primary">Add</button>
+    </form>
+    <p id="errorMsg" class="error" role="alert" hidden=></p>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+      <span id="counter" class="counter" aria-live="polite"></span>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+    <p id="emptyState" class="empty" hidden=></p>
+
+    <footer class="app-footer">
+      <button id="clearCompleted" class="btn btn-ghost">Clear completed</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
