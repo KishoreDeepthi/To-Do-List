@@ -1,0 +1,33 @@
+# TaskNest – Interactive To-Do List
+
+A responsive to-do list built with plain HTML, CSS and JavaScript. Tasks are saved in the browser's Local Storage, so they survive page refreshes.
+
+## Features
+- Add, display, edit, complete and delete tasks
+- Edit inline: click ✏️ or double-click the text (Enter saves, Esc cancels)
+- Filter by All / Active / Completed
+- Live "tasks left" counter and a "Clear completed" button
+- Input validation and friendly empty states
+- Persistent storage with Local Storage
+- Responsive layout for phones, tablets and desktops
+
+## How to Run
+1. Download or clone this repository.
+2. Open `index.html` in Google Chrome (or any modern browser).
+
+No build step or installation needed.
+
+## Project Structure
+```
+TaskNest/
+├── index.html   – page structure
+├── style.css    – styling and responsive layout
+├── script.js    – app logic and Local Storage
+└── README.md
+```
+
+## Tech Stack
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Tools: Eclipse / VS Code, Google Chrome, Git and GitHub
